@@ -13,6 +13,7 @@ add_library(
         Ae.cpp
         jm.cpp
         uz.cpp
+        doa.cpp
 )
 
 
